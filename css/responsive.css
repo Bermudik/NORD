@@ -133,3 +133,24 @@
     }
 
 }
+/* NEW ARRIVALS RESPONSIVE */
+
+@media (max-width: 900px) {
+    .arrival-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .new-arrivals {
+        padding-block: 60px;
+    }
+
+    .arrival-grid {
+        gap: 14px;
+    }
+
+    .arrival-title {
+        font-size: 15px;
+    }
+}

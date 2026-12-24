@@ -152,38 +152,40 @@ input {
 /* HERO VISUAL */
 
 .hero-artwork {
-    min-height: 430px;
     position: relative;
+    width: 100%;
+    aspect-ratio: 0.95 / 1;
+    min-height: 430px;
     overflow: hidden;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background:
-        radial-gradient(circle at 70% 30%, #D7D1BF, transparent 40%),
-        linear-gradient(140deg, #B5AF9E, #DAD6CB 60%, #8E917E);
+    background: #DAD6CB;
 }
-
-.artwork-letter {
-    font-size: clamp(180px, 24vw, 330px);
-    font-weight: 700;
-    color: rgba(245, 243, 237, 0.75);
-    line-height: 1;
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: -3%;
+    width: 103%;
+    height: 103%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
 }
-
 .artwork-label {
     position: absolute;
+    z-index: 1;
     bottom: 24px;
     left: 24px;
     right: 24px;
     display: flex;
     justify-content: space-between;
     gap: 12px;
+    padding: 12px 14px;
     color: var(--color-charcoal);
+    background: rgba(245, 243, 237, 0.88);
+    backdrop-filter: blur(6px);
     font-size: 9px;
     letter-spacing: 1px;
     font-weight: 700;
 }
-
 
 /* CATEGORIES */
 
@@ -221,13 +223,19 @@ input {
 }
 
 .category-card {
-    min-height: 300px;
+    aspect-ratio: 4 / 5;
+    min-height: 0;
     padding: 24px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     position: relative;
     transition: transform 0.25s ease;
+
+    color: #FFFFFF;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .category-card:hover {
@@ -252,17 +260,37 @@ input {
 }
 
 .category-men {
-    background: #D8D5CB;
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.30),
+            rgba(0, 0, 0, 0.05) 45%,
+            rgba(0, 0, 0, 0.40)
+        ),
+        url("../assets/images/categories/men.webp");
 }
 
 .category-women {
-    background: #D1C9BD;
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.30),
+            rgba(0, 0, 0, 0.05) 45%,
+            rgba(0, 0, 0, 0.40)
+        ),
+        url("../assets/images/categories/women.webp");
 }
 
 .category-accessories {
-    background: #C5C6B9;
+    background-image:
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.30),
+            rgba(0, 0, 0, 0.05) 45%,
+            rgba(0, 0, 0, 0.40)
+        ),
+        url("../assets/images/categories/accessories.webp");
 }
-
 
 /* BRAND STATEMENT */
 
@@ -306,4 +334,49 @@ input {
 .footer-inner > span {
     color: var(--color-muted);
     font-size: 11px;
+}
+/* NEW ARRIVALS */
+
+.new-arrivals {
+    padding-block: 90px;
+}
+
+.arrival-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.arrival-card {
+    min-width: 0;
+}
+
+.arrival-image-wrap {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #EAE8E1;
+}
+
+.arrival-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.arrival-category {
+    margin-top: 16px;
+    color: #77786F;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    font-weight: 700;
+}
+
+.arrival-title {
+    margin-top: 7px;
+    color: var(--color-charcoal);
+    font-size: 17px;
+    font-weight: 500;
 }
