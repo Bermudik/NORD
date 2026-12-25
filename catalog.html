@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Explore the NORD collection of contemporary clothing and accessories."
+    >
+
+    <title>Shop the Collection — NORD</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="catalog.html?category=men">Men's</a>
+                <a href="catalog.html?category=women">Women's</a>
+                <a href="catalog.html?category=accessories">Accessories</a>
+                <a href="catalog.html?sale=true">Sale</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="favorites.html" aria-label="Favorites">♡</a>
+                <a href="auth.html" aria-label="Account">Account</a>
+                <a href="cart.html" aria-label="Shopping bag">Bag (0)</a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+        <!-- Catalog Introduction -->
+        <section class="catalog-intro container">
+
+            <p class="eyebrow" id="catalog-eyebrow">SHOP NORD</p>
+
+            <h1 id="catalog-title">The collection.</h1>
+
+            <p class="catalog-description">
+                Considered pieces.
+                Timeless design.
+                Everyday essentials.
+            </p>
+
+        </section>
+
+
+        <!-- Product Catalog -->
+        <section class="catalog-section container">
+
+            <div class="catalog-toolbar">
+
+                <p id="product-count">
+                    Our collection
+                </p>
+
+            </div>
+
+     <!-- Catalog Toolbar -->
+<div class="catalog-toolbar">
+
+    <p id="product-count">
+        Our collection
+    </p>
+
+    <label class="catalog-sort-label" for="sort-select">
+
+        <span>Sort by</span>
+
+        <select id="sort-select">
+            <option value="recommended">Recommended</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name-asc">Name: A to Z</option>
+        </select>
+
+    </label>
+
+</div>
+
+
+<!-- Product Grid -->
+<div
+    class="product-grid"
+    id="product-grid"
+    aria-live="polite"
+>
+</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <p>
+                Independent design concept.
+                Demonstration store — no real purchases or payments.
+            </p>
+
+            <span>
+                © <span id="current-year">2026</span> NORD
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

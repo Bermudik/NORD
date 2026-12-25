@@ -154,3 +154,94 @@
         font-size: 15px;
     }
 }
+/* =================================
+   NORD — CATALOG RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .catalog-intro {
+        padding-top: 65px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 18px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .catalog-intro {
+        padding-top: 45px;
+        padding-bottom: 35px;
+    }
+
+    .catalog-intro h1 {
+        font-size: 40px;
+    }
+
+    .catalog-section {
+        padding-bottom: 70px;
+    }
+
+    .product-grid {
+        gap: 28px 12px;
+    }
+
+    .product-info {
+        padding-top: 11px;
+    }
+
+    .product-name {
+        font-size: 14px;
+    }
+
+    .product-category {
+        font-size: 9px;
+    }
+
+    .product-price {
+        gap: 7px;
+        margin-top: 7px;
+    }
+
+    .current-price {
+        font-size: 13px;
+    }
+
+    .old-price {
+        font-size: 11px;
+    }
+
+    .product-badges {
+        top: 9px;
+        left: 9px;
+    }
+
+    .product-badge {
+        padding: 5px 7px;
+        font-size: 8px;
+    }
+
+}
+@media (max-width: 600px) {
+
+    .catalog-toolbar {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .catalog-sort-label {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .catalog-sort-label select {
+        flex: 1;
+        max-width: 230px;
+    }
+
+}
