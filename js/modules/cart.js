@@ -1,3 +1,4 @@
+
 // NORD — Cart Module
 
 import { getStorage, setStorage } from "./storage.js";
@@ -16,6 +17,58 @@ export function getCart() {
 }
 
 
+// Update shopping bag counter
+
+export function updateCartBadge() {
+
+    const totalQuantity = getCart().reduce((total, item) => {
+
+        if (
+            !item ||
+            !Number.isInteger(item.quantity) ||
+            item.quantity < 1
+        ) {
+            return total;
+        }
+
+        return total + item.quantity;
+
+    }, 0);
+
+
+    const bagLinks = document.querySelectorAll(
+        '.header-actions a[href="cart.html"]'
+    );
+
+    bagLinks.forEach(link => {
+
+        link.textContent = `Bag (${totalQuantity})`;
+
+        link.setAttribute(
+            "aria-label",
+            `Shopping bag, ${totalQuantity} items`
+        );
+
+    });
+
+}
+
+
+// Save cart and update its counter
+
+function saveCart(cart) {
+
+    const success = setStorage(CART_KEY, cart);
+
+    if (success) {
+        updateCartBadge();
+    }
+
+    return success;
+
+}
+
+
 // Add product to cart
 
 export function addToCart(productId, size) {
@@ -25,9 +78,6 @@ export function addToCart(productId, size) {
     }
 
     const cart = getCart();
-
-
-    // Check if the same product and size already exist
 
     const existingItem = cart.find(item =>
         item.productId === productId &&
@@ -49,9 +99,72 @@ export function addToCart(productId, size) {
 
     }
 
+    return saveCart(cart);
 
-    // Save updated cart
+}
 
-    return setStorage(CART_KEY, cart);
+
+// Update cart item quantity
+
+export function updateCartQuantity(productId, size, quantity) {
+
+    if (
+        !productId ||
+        !size ||
+        !Number.isInteger(quantity) ||
+        quantity < 1
+    ) {
+        return false;
+    }
+
+    const cart = getCart();
+
+    const item = cart.find(item =>
+        item.productId === productId &&
+        item.size === size
+    );
+
+    if (!item) {
+        return false;
+    }
+
+    item.quantity = quantity;
+
+    return saveCart(cart);
+
+}
+
+
+// Remove item from cart
+
+export function removeFromCart(productId, size) {
+
+    if (!productId || !size) {
+        return false;
+    }
+
+    const cart = getCart();
+
+    const updatedCart = cart.filter(item =>
+        !(
+            item.productId === productId &&
+            item.size === size
+        )
+    );
+
+    if (updatedCart.length === cart.length) {
+        return false;
+    }
+
+    return saveCart(updatedCart);
+
+}
+
+
+// Clear cart
+
+export function clearCart() {
+
+    return saveCart([]);
 
 }

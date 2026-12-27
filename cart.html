@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Review your selected NORD pieces in your shopping bag.">
+
+    <title>Your Bag — NORD</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="catalog.html?category=men">Men's</a>
+                <a href="catalog.html?category=women">Women's</a>
+                <a href="catalog.html?category=accessories">Accessories</a>
+                <a href="catalog.html?sale=true">Sale</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="favorites.html" aria-label="Favorites">♡</a>
+                <a href="auth.html" aria-label="Account">Account</a>
+                <a href="cart.html" aria-label="Shopping bag" aria-current="page">
+                    Bag (0)
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+        <!-- Cart Introduction -->
+        <section class="cart-intro container">
+
+            <p class="eyebrow">YOUR SELECTION</p>
+
+            <h1>Your bag.</h1>
+
+            <p class="cart-description">
+                Considered pieces, selected by you.
+            </p>
+
+        </section>
+
+
+        <!-- Cart Content -->
+        <section class="cart-section container" id="cart-page">
+
+            <!-- Cart with Products -->
+            <div class="cart-layout" id="cart-content">
+
+                <div class="cart-items-column">
+
+                    <div class="cart-items-heading">
+
+                        <h2>Your items</h2>
+
+                        <p id="cart-item-count">0 items</p>
+
+                    </div>
+
+                    <div class="cart-items" id="cart-items" aria-live="polite">
+                    </div>
+
+                </div>
+
+
+                <!-- Order Summary -->
+                <aside class="cart-summary" aria-label="Order summary">
+
+                    <h2>Summary</h2>
+
+                    <div class="cart-summary-row">
+
+                        <span>Subtotal</span>
+
+                        <strong id="cart-subtotal">€0.00</strong>
+
+                    </div>
+
+                    <p class="cart-demo-note">
+                        Demonstration store. No real purchases or payments
+                        are processed.
+                    </p>
+
+                    <a href="checkout.html" class="cart-checkout-button" id="checkout-link">
+                        Continue to checkout
+                    </a>
+
+                    <a href="catalog.html" class="cart-continue-link">
+                        Continue shopping
+                    </a>
+
+                </aside>
+
+            </div>
+
+
+            <!-- Empty Cart -->
+            <div class="cart-empty" id="cart-empty" hidden>
+
+                <h2>Your bag is empty.</h2>
+
+                <p>
+                    Discover considered pieces designed for everyday living.
+                </p>
+
+                <a href="catalog.html" class="cart-continue-link">
+                    Explore the collection
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <p>
+                Independent design concept.
+                Demonstration store — no real purchases or payments.
+            </p>
+
+            <span>
+                © <span id="current-year">2026</span> NORD
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
