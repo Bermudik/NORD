@@ -159,6 +159,7 @@ input {
     overflow: hidden;
     background: #DAD6CB;
 }
+
 .hero-image {
     position: absolute;
     top: 0;
@@ -169,6 +170,7 @@ input {
     object-position: center top;
     display: block;
 }
+
 .artwork-label {
     position: absolute;
     z-index: 1;
@@ -242,7 +244,7 @@ input {
     transform: translateY(-5px);
 }
 
-.category-card > span:first-child {
+.category-card>span:first-child {
     font-size: 10px;
     letter-spacing: 1.5px;
 }
@@ -261,34 +263,28 @@ input {
 
 .category-men {
     background-image:
-        linear-gradient(
-            180deg,
+        linear-gradient(180deg,
             rgba(0, 0, 0, 0.30),
             rgba(0, 0, 0, 0.05) 45%,
-            rgba(0, 0, 0, 0.40)
-        ),
+            rgba(0, 0, 0, 0.40)),
         url("../assets/images/categories/men.webp");
 }
 
 .category-women {
     background-image:
-        linear-gradient(
-            180deg,
+        linear-gradient(180deg,
             rgba(0, 0, 0, 0.30),
             rgba(0, 0, 0, 0.05) 45%,
-            rgba(0, 0, 0, 0.40)
-        ),
+            rgba(0, 0, 0, 0.40)),
         url("../assets/images/categories/women.webp");
 }
 
 .category-accessories {
     background-image:
-        linear-gradient(
-            180deg,
+        linear-gradient(180deg,
             rgba(0, 0, 0, 0.30),
             rgba(0, 0, 0, 0.05) 45%,
-            rgba(0, 0, 0, 0.40)
-        ),
+            rgba(0, 0, 0, 0.40)),
         url("../assets/images/categories/accessories.webp");
 }
 
@@ -331,10 +327,11 @@ input {
 }
 
 .footer-inner p,
-.footer-inner > span {
+.footer-inner>span {
     color: var(--color-muted);
     font-size: 11px;
 }
+
 /* NEW ARRIVALS */
 
 .new-arrivals {
@@ -380,6 +377,7 @@ input {
     font-size: 17px;
     font-weight: 500;
 }
+
 /* =================================
    NORD — PRODUCT CATALOG
 ================================= */
@@ -547,6 +545,7 @@ input {
     font-size: 12px;
     text-decoration: line-through;
 }
+
 /* EMPTY CATALOG */
 
 .catalog-empty {
@@ -556,6 +555,7 @@ input {
     font-size: 15px;
     text-align: center;
 }
+
 /* CATALOG SORTING */
 
 .catalog-sort-label {
@@ -583,4 +583,272 @@ input {
 .catalog-sort-label select:focus-visible {
     outline: 2px solid #76513D;
     outline-offset: 3px;
+}
+
+/* =================================
+   NORD — PRODUCT DETAIL
+================================= */
+
+/* MAIN LAYOUT */
+
+.product-detail {
+    padding-top: 35px;
+    padding-bottom: 110px;
+}
+
+.product-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+
+    color: #806F65;
+    font-size: 11px;
+}
+
+.product-breadcrumb a:hover {
+    color: #342722;
+}
+
+.product-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: start;
+    gap: clamp(35px, 6vw, 85px);
+}
+
+
+/* PRODUCT IMAGE */
+
+.product-gallery {
+    min-width: 0;
+}
+
+.product-detail-image-wrap {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #E8E3DC;
+}
+
+.product-detail-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+}
+
+
+/* PRODUCT INFORMATION */
+
+.product-info-panel {
+    min-width: 0;
+    padding-top: 20px;
+}
+
+.product-info-panel .eyebrow {
+    margin-bottom: 14px;
+}
+
+.product-info-panel h1 {
+    font-size: clamp(34px, 4vw, 49px);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+}
+
+.product-detail-price {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+#product-price {
+    color: #342722;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+#product-old-price {
+    color: #806F65;
+    font-size: 15px;
+}
+
+
+/* DESCRIPTION */
+
+.product-description {
+    max-width: 480px;
+    color: #74675F;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.product-fit {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+
+    margin-top: 25px;
+    padding-block: 18px;
+
+    border-top: 1px solid rgba(52, 39, 34, 0.15);
+    border-bottom: 1px solid rgba(52, 39, 34, 0.15);
+}
+
+.product-fit span {
+    color: #806F65;
+    font-size: 12px;
+}
+
+.product-fit p {
+    color: #342722;
+    font-size: 13px;
+}
+
+
+/* SIZE SELECTION */
+
+.product-size-section {
+    margin-top: 32px;
+}
+
+.product-size-section h2 {
+    margin-bottom: 16px;
+
+    color: #342722;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.product-size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.product-size-option {
+    min-width: 52px;
+    height: 46px;
+    padding-inline: 13px;
+
+    border: 1px solid rgba(52, 39, 34, 0.25);
+    background: transparent;
+
+    color: #342722;
+    font-family: inherit;
+    font-size: 12px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.product-size-option:hover {
+    border-color: #342722;
+    background: #F0EAE2;
+}
+
+.product-size-option.is-selected {
+    border-color: #342722;
+    background: #342722;
+    color: #FFFFFF;
+}
+
+.product-size-option:focus-visible {
+    outline: 2px solid #76513D;
+    outline-offset: 3px;
+}
+
+
+/* ADD TO BAG */
+
+.product-add-button {
+    width: 100%;
+    min-height: 54px;
+    justify-content: center;
+
+    margin-top: 28px;
+    border: none;
+
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* PRODUCT FEATURES */
+
+.product-features {
+    margin-top: 42px;
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(52, 39, 34, 0.15);
+}
+
+.product-features h2 {
+    margin-bottom: 18px;
+
+    color: #342722;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#product-features-list {
+    display: grid;
+    gap: 12px;
+
+    list-style: none;
+}
+
+#product-features-list li {
+    color: #74675F;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#product-features-list li::before {
+    content: "—";
+    margin-right: 10px;
+    color: #806F65;
+}
+
+
+/* PRODUCT NOT FOUND */
+
+.product-not-found {
+    padding-block: 100px;
+    text-align: center;
+}
+
+.product-not-found h1 {
+    margin-bottom: 16px;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+}
+
+.product-not-found p {
+    color: #74675F;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Add to bag button states */
+
+.product-add-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.product-add-button:enabled {
+    opacity: 1;
+    cursor: pointer;
 }

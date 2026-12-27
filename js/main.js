@@ -1,7 +1,7 @@
 // NORD — Main JavaScript
 
 import { initCatalog } from "./pages/catalog.js";
-
+import { initProduct } from "./pages/product.js";
 
 console.log("NORD project is running!");
 
@@ -18,3 +18,4 @@ if (currentYear) {
 // Initialize catalog
 
 initCatalog();
+initProduct();

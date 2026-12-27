@@ -32,6 +32,7 @@
         flex-wrap: wrap;
     }
 }
+
 /* SMALL TABLETS */
 
 @media (max-width: 700px) {
@@ -133,6 +134,7 @@
     }
 
 }
+
 /* NEW ARRIVALS RESPONSIVE */
 
 @media (max-width: 900px) {
@@ -154,6 +156,7 @@
         font-size: 15px;
     }
 }
+
 /* =================================
    NORD — CATALOG RESPONSIVE
 ================================= */
@@ -227,6 +230,7 @@
     }
 
 }
+
 @media (max-width: 600px) {
 
     .catalog-toolbar {
@@ -242,6 +246,58 @@
     .catalog-sort-label select {
         flex: 1;
         max-width: 230px;
+    }
+
+}
+
+/* =================================
+   NORD — PRODUCT DETAIL RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+
+    .product-layout {
+        gap: 28px;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    }
+
+    .product-info-panel {
+        padding-top: 5px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .product-detail {
+        padding-top: 25px;
+        padding-bottom: 70px;
+    }
+
+    .product-layout {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .product-detail-image-wrap {
+        aspect-ratio: 4 / 5;
+    }
+
+    .product-info-panel {
+        padding-top: 0;
+    }
+
+    .product-info-panel h1 {
+        font-size: 36px;
+    }
+
+    .product-detail-price {
+        margin-top: 14px;
+    }
+
+    .product-features {
+        margin-top: 32px;
     }
 
 }
