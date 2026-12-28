@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Your NORD demonstration order has been completed.">
+
+    <title>Order Confirmed — NORD</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="catalog.html?category=men">Men's</a>
+                <a href="catalog.html?category=women">Women's</a>
+                <a href="catalog.html?category=accessories">Accessories</a>
+                <a href="catalog.html?sale=true">Sale</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="favorites.html" aria-label="Favorites">&#9825;</a>
+                <a href="auth.html" aria-label="Account">Account</a>
+                <a href="cart.html" aria-label="Shopping bag">
+                    Bag (0)
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+        <section class="order-success-section container" id="order-success-page">
+
+            <!-- Successful Order -->
+            <div id="order-success-content" hidden>
+
+                <div class="order-success-heading">
+
+                    <p class="eyebrow">ORDER CONFIRMED</p>
+
+                    <h1>Thank you.</h1>
+
+                    <p>
+                        Your demonstration order has been completed successfully.
+                    </p>
+
+                </div>
+
+
+                <!-- Order Reference -->
+                <div class="order-success-card">
+
+                    <p class="order-success-label">
+                        DEMONSTRATION ORDER REFERENCE
+                    </p>
+
+                    <strong id="demo-order-number">
+                        —
+                    </strong>
+
+                </div>
+
+
+                <!-- Order Details -->
+                <div class="order-success-details">
+
+                    <h2>Order summary</h2>
+
+                    <p id="success-order-count">
+                        0 items
+                    </p>
+
+                    <div class="success-order-items" id="success-order-items">
+                    </div>
+
+
+                    <div class="success-order-total">
+
+                        <span>Total</span>
+
+                        <strong id="success-order-total">
+                            &euro;0.00
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <p class="order-success-demo-note">
+                    This is a demonstration order only.
+                    No real purchase or payment has taken place.
+                </p>
+
+
+                <div class="order-success-actions">
+
+                    <a href="catalog.html" class="cart-checkout-button">
+                        Continue shopping
+                    </a>
+
+                    <a href="index.html" class="cart-continue-link">
+                        Back to homepage
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- No Order Available -->
+            <div class="order-success-unavailable" id="order-success-unavailable" hidden>
+
+                <h1>No recent order found.</h1>
+
+                <p>
+                    There is no completed demonstration order to display.
+                </p>
+
+                <a href="catalog.html" class="cart-continue-link">
+                    Explore the collection
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <p>
+                Independent design concept.
+                Demonstration store — no real purchases or payments.
+            </p>
+
+            <span>
+                &copy; <span id="current-year">2026</span> NORD
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

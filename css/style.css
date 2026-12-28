@@ -1162,3 +1162,598 @@ input {
     outline: 2px solid var(--color-olive);
     outline-offset: 4px;
 }
+
+/* =========================================
+   NORD — CHECKOUT PAGE
+========================================= */
+
+
+/* Checkout Introduction */
+
+.checkout-intro {
+    padding-top: 85px;
+    padding-bottom: 55px;
+}
+
+.checkout-intro .eyebrow {
+    color: var(--color-olive);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.checkout-intro h1 {
+    margin-top: 12px;
+    font-size: clamp(42px, 5vw, 64px);
+    font-weight: 400;
+    letter-spacing: -3px;
+}
+
+.checkout-description {
+    margin-top: 12px;
+    color: var(--color-muted);
+    font-size: 15px;
+}
+
+
+/* Checkout Layout */
+
+.checkout-section {
+    padding-bottom: 110px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: 65px;
+    align-items: start;
+}
+
+
+/* Checkout Headings */
+
+.checkout-form-column>h2,
+.checkout-summary>h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+
+/* Demonstration Notes */
+
+.checkout-demo-note {
+    margin-top: 18px;
+    padding: 15px 17px;
+    background: #EAE7DF;
+    color: var(--color-muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* Checkout Form */
+
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.checkout-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.checkout-field label {
+    color: var(--color-charcoal);
+    font-size: 12px;
+}
+
+.checkout-field input {
+    width: 100%;
+    min-height: 50px;
+    padding: 13px 15px;
+
+    border: 1px solid rgba(37, 39, 34, 0.2);
+
+    background: var(--color-white);
+    color: var(--color-charcoal);
+
+    font-family: inherit;
+    font-size: 14px;
+
+    border-radius: 0;
+    transition: border-color 0.2s ease;
+}
+
+.checkout-field input:focus-visible {
+    outline: 2px solid var(--color-olive);
+    outline-offset: 3px;
+}
+
+
+/* Place Order Button */
+
+.checkout-submit-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 54px;
+    margin-top: 5px;
+    padding: 15px 20px;
+
+    border: none;
+
+    background: var(--color-charcoal);
+    color: var(--color-white);
+
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.checkout-submit-button:hover {
+    background: var(--color-olive);
+}
+
+
+/* Order Summary */
+
+.checkout-summary {
+    position: sticky;
+    top: 25px;
+
+    padding: 28px;
+
+    background: var(--color-white);
+    border: 1px solid rgba(37, 39, 34, 0.08);
+}
+
+.checkout-summary>h2 {
+    margin-bottom: 10px;
+}
+
+.checkout-item-count {
+    color: var(--color-muted);
+    font-size: 12px;
+}
+
+.checkout-items {
+    display: flex;
+    flex-direction: column;
+    margin-top: 12px;
+}
+
+
+/* Individual Checkout Item */
+
+.checkout-item {
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+    gap: 14px;
+    align-items: start;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid rgba(37, 39, 34, 0.12);
+}
+
+
+/* Checkout Product Image */
+
+.checkout-item-image-wrap {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+
+    overflow: hidden;
+    background: #EAE7DF;
+}
+
+.checkout-item-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* Checkout Product Information */
+
+.checkout-item-info {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.checkout-item-category {
+    color: var(--color-muted);
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.checkout-item-name {
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.checkout-item-size,
+.checkout-item-quantity {
+    margin-top: 7px;
+    color: var(--color-muted);
+    font-size: 11px;
+}
+
+.checkout-item-price {
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* Checkout Price Summary */
+
+.checkout-summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 16px 0;
+
+    border-top: 1px solid rgba(37, 39, 34, 0.12);
+
+    font-size: 13px;
+}
+
+.checkout-summary-row strong {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.checkout-total-row {
+    border-top: 1px solid rgba(37, 39, 34, 0.2);
+}
+
+.checkout-total-row strong {
+    font-size: 18px;
+}
+
+
+/* Checkout Summary Note */
+
+.checkout-summary .checkout-demo-note {
+    margin-top: 15px;
+    padding: 0;
+    background: transparent;
+}
+
+.checkout-back-link {
+    display: inline-flex;
+    margin-top: 20px;
+
+    color: var(--color-charcoal);
+    font-size: 12px;
+
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+
+/* Empty Checkout */
+
+.checkout-empty {
+    padding: 85px 20px;
+    background: var(--color-white);
+    text-align: center;
+}
+
+.checkout-empty h2 {
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.checkout-empty p {
+    margin-top: 12px;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.checkout-empty .cart-continue-link {
+    margin-top: 25px;
+}
+
+
+/* Checkout Form Message */
+
+#checkout-form-message {
+    margin-top: 12px;
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* Hidden Elements */
+
+.checkout-layout[hidden],
+.checkout-empty[hidden],
+#checkout-form-message[hidden] {
+    display: none !important;
+}
+
+
+/* Keyboard Accessibility */
+
+.checkout-field input:focus-visible,
+.checkout-submit-button:focus-visible,
+.checkout-back-link:focus-visible {
+    outline: 2px solid var(--color-olive);
+    outline-offset: 4px;
+}
+
+.checkout-submit-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   NORD — ORDER SUCCESS PAGE
+========================================= */
+
+
+/* Main Section */
+
+.order-success-section {
+    padding-top: 85px;
+    padding-bottom: 110px;
+}
+
+
+/* Success Heading */
+
+.order-success-heading {
+    text-align: center;
+}
+
+.order-success-heading .eyebrow {
+    color: var(--color-olive);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.order-success-heading h1 {
+    margin-top: 15px;
+    font-size: clamp(42px, 5vw, 64px);
+    font-weight: 400;
+    letter-spacing: -3px;
+}
+
+.order-success-heading>p:last-child {
+    margin-top: 15px;
+    color: var(--color-muted);
+    font-size: 15px;
+}
+
+
+/* Demonstration Order Reference */
+
+.order-success-card {
+    max-width: 500px;
+    margin: 40px auto 0;
+    padding: 28px;
+
+    background: var(--color-white);
+    border: 1px solid rgba(37, 39, 34, 0.1);
+
+    text-align: center;
+}
+
+.order-success-label {
+    color: var(--color-muted);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.order-success-card strong {
+    display: block;
+    margin-top: 12px;
+
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+
+/* Order Details */
+
+.order-success-details {
+    max-width: 750px;
+    margin: 65px auto 0;
+}
+
+.order-success-details h2 {
+    font-size: 23px;
+    font-weight: 400;
+}
+
+#success-order-count {
+    margin-top: 8px;
+    color: var(--color-muted);
+    font-size: 13px;
+}
+
+
+/* Order Items */
+
+.success-order-items {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+}
+
+.success-order-item {
+    display: grid;
+    grid-template-columns: 105px minmax(0, 1fr) auto;
+    gap: 22px;
+    align-items: start;
+
+    padding: 22px 0;
+
+    border-top: 1px solid rgba(37, 39, 34, 0.12);
+}
+
+
+/* Product Image */
+
+.success-order-item-image-wrap {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+
+    overflow: hidden;
+    background: #EAE7DF;
+}
+
+.success-order-item-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* Product Information */
+
+.success-order-item-info {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.success-order-item-name {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.success-order-item-details {
+    margin-top: 9px;
+    color: var(--color-muted);
+    font-size: 13px;
+}
+
+.success-order-item-price {
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* Order Total */
+
+.success-order-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 10px;
+    padding: 22px 0;
+
+    border-top: 1px solid rgba(37, 39, 34, 0.2);
+
+    font-size: 15px;
+}
+
+.success-order-total strong {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+
+/* Demonstration Notice */
+
+.order-success-demo-note {
+    max-width: 600px;
+    margin: 25px auto 0;
+
+    color: var(--color-muted);
+    font-size: 12px;
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* Navigation Actions */
+
+.order-success-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    max-width: 320px;
+    margin: 35px auto 0;
+}
+
+.order-success-actions .cart-checkout-button {
+    margin-top: 0;
+}
+
+.order-success-actions .cart-continue-link {
+    margin-top: 16px;
+}
+
+
+/* Unavailable Order */
+
+.order-success-unavailable {
+    padding: 85px 20px;
+
+    background: var(--color-white);
+    text-align: center;
+}
+
+.order-success-unavailable h1 {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+.order-success-unavailable p {
+    margin-top: 15px;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.order-success-unavailable .cart-continue-link {
+    margin-top: 25px;
+}
+
+
+/* Hidden Elements */
+
+#order-success-content[hidden],
+#order-success-unavailable[hidden] {
+    display: none !important;
+}
+
+
+/* Keyboard Accessibility */
+
+.order-success-actions a:focus-visible,
+.order-success-unavailable a:focus-visible {
+    outline: 2px solid var(--color-olive);
+    outline-offset: 4px;
+}

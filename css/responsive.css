@@ -441,3 +441,211 @@
     }
 
 }
+
+/* =========================================
+   NORD — CHECKOUT RESPONSIVE
+========================================= */
+
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+    .checkout-intro {
+        padding-top: 65px;
+    }
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .checkout-summary {
+        position: static;
+        max-width: 550px;
+        width: 100%;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .checkout-intro {
+        padding-top: 45px;
+        padding-bottom: 35px;
+    }
+
+    .checkout-intro h1 {
+        font-size: 40px;
+        letter-spacing: -2px;
+    }
+
+    .checkout-section {
+        padding-bottom: 70px;
+    }
+
+    .checkout-layout {
+        gap: 35px;
+    }
+
+    .checkout-form-column>h2,
+    .checkout-summary>h2 {
+        font-size: 19px;
+    }
+
+    .checkout-form {
+        gap: 19px;
+        margin-top: 24px;
+    }
+
+    .checkout-field input {
+        min-height: 48px;
+    }
+
+    .checkout-summary {
+        padding: 22px;
+    }
+
+    .checkout-item {
+        grid-template-columns: 76px minmax(0, 1fr);
+        gap: 12px;
+        padding: 16px 0;
+    }
+
+    .checkout-item-image-wrap {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+    }
+
+    .checkout-item-info {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .checkout-item-price {
+        grid-column: 2;
+        grid-row: 2;
+        margin-top: 5px;
+        font-size: 13px;
+    }
+
+    .checkout-empty {
+        padding: 65px 18px;
+    }
+
+    .checkout-empty h2 {
+        font-size: 23px;
+    }
+
+}
+
+/* =========================================
+   NORD — ORDER SUCCESS RESPONSIVE
+========================================= */
+
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+    .order-success-section {
+        padding-top: 65px;
+    }
+
+    .order-success-details {
+        max-width: 650px;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .order-success-section {
+        padding-top: 45px;
+        padding-bottom: 70px;
+    }
+
+    .order-success-heading h1 {
+        font-size: 40px;
+        letter-spacing: -2px;
+    }
+
+    .order-success-heading>p:last-child {
+        font-size: 13px;
+    }
+
+    .order-success-card {
+        margin-top: 30px;
+        padding: 23px 15px;
+    }
+
+    .order-success-card strong {
+        font-size: 14px;
+    }
+
+    .order-success-details {
+        margin-top: 45px;
+    }
+
+    .order-success-details h2 {
+        font-size: 20px;
+    }
+
+    .success-order-item {
+        grid-template-columns: 85px minmax(0, 1fr);
+        gap: 14px;
+        padding: 18px 0;
+    }
+
+    .success-order-item-image-wrap {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+    }
+
+    .success-order-item-info {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .success-order-item-name {
+        font-size: 14px;
+    }
+
+    .success-order-item-details {
+        font-size: 11px;
+    }
+
+    .success-order-item-price {
+        grid-column: 2;
+        grid-row: 2;
+        margin-top: 5px;
+        font-size: 13px;
+    }
+
+    .success-order-total {
+        font-size: 14px;
+    }
+
+    .success-order-total strong {
+        font-size: 17px;
+    }
+
+    .order-success-demo-note {
+        font-size: 11px;
+    }
+
+    .order-success-unavailable {
+        padding: 65px 18px;
+    }
+
+    .order-success-unavailable h1 {
+        font-size: 25px;
+    }
+
+}
