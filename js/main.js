@@ -6,6 +6,7 @@ import { initCart } from "./pages/cart.js";
 import { updateCartBadge } from "./modules/cart.js";
 import { initCheckout } from "./pages/checkout.js";
 import { initOrderSuccess } from "./pages/order-success.js";
+import { initFavorites } from "./pages/favorites.js";
 console.log("NORD project is running!");
 
 
@@ -23,6 +24,7 @@ if (currentYear) {
 initCatalog();
 initProduct();
 initCart();
+initFavorites();
 initCheckout();
 initOrderSuccess();
 updateCartBadge();

@@ -1757,3 +1757,212 @@ input {
     outline: 2px solid var(--color-olive);
     outline-offset: 4px;
 }
+
+/* =================================
+   NORD — FAVORITES PAGE
+================================= */
+
+/* Favorites Introduction */
+
+.favorites-intro {
+    padding-bottom: 45px;
+}
+
+
+/* Favorites Section */
+
+.favorites-section {
+    padding-bottom: 110px;
+}
+
+
+/* Favorites Items Heading */
+
+.favorites-items-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(37, 39, 34, 0.15);
+}
+
+.favorites-items-heading h2 {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.favorites-items-heading p {
+    color: var(--color-muted);
+    font-size: 13px;
+}
+
+
+/* Favorites Product Grid */
+
+.favorites-grid {
+    margin-top: 26px;
+}
+
+.favorites-grid .product-card {
+    position: relative;
+}
+
+/* Empty Favorites */
+
+.favorites-empty {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 45px 20px 85px;
+    text-align: center;
+}
+
+.favorites-empty h2 {
+    font-size: 28px;
+    font-weight: 400;
+    letter-spacing: -0.8px;
+}
+
+.favorites-empty p {
+    max-width: 430px;
+    margin: 14px auto 23px;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* Remove Favorite Button */
+
+.favorite-remove-button {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(37, 39, 34, 0.12);
+    border-radius: 50%;
+    background: var(--color-cream);
+    color: var(--color-charcoal);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.favorite-remove-button:hover {
+    background: var(--color-charcoal);
+    color: var(--color-cream);
+}
+
+.favorite-remove-button:focus-visible {
+    outline: 2px solid #76513D;
+    outline-offset: 3px;
+}
+
+/* =================================
+   NORD — PRODUCT FAVORITES BUTTON
+================================= */
+
+.product-favorite-action {
+    margin-top: -12px;
+    margin-bottom: 25px;
+}
+
+.product-favorite-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 5px 0;
+
+    border: none;
+    background: transparent;
+
+    color: var(--color-charcoal);
+    font-family: inherit;
+    font-size: 13px;
+
+    cursor: pointer;
+
+    transition: color 0.2s ease;
+}
+
+.product-favorite-icon {
+    font-size: 23px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.product-favorite-button:hover {
+    color: #76513D;
+}
+
+.product-favorite-button:hover .product-favorite-icon {
+    transform: scale(1.12);
+}
+
+
+/* Active Favorite State */
+
+.product-favorite-button[aria-pressed="true"] {
+    color: #76513D;
+}
+
+.product-favorite-button:focus-visible {
+    outline: 2px solid #76513D;
+    outline-offset: 5px;
+}
+
+/* =================================
+   NORD — CATALOG FAVORITES
+================================= */
+
+.product-grid:not(.favorites-grid) .product-card {
+    position: relative;
+}
+
+.catalog-favorite-button {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+
+    display: grid;
+    place-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid rgba(37, 39, 34, 0.12);
+    border-radius: 50%;
+
+    background: var(--color-cream);
+    color: var(--color-charcoal);
+
+    font-size: 22px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.catalog-favorite-button:hover {
+    background: var(--color-charcoal);
+    color: var(--color-cream);
+}
+
+.catalog-favorite-button[aria-pressed="true"] {
+    color: #76513D;
+}
+
+.catalog-favorite-button:focus-visible {
+    outline: 2px solid #76513D;
+    outline-offset: 3px;
+}

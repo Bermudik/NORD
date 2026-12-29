@@ -649,3 +649,89 @@
     }
 
 }
+
+/* =================================
+   NORD — FAVORITES RESPONSIVE
+================================= */
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+    .favorites-intro {
+        padding-top: 65px;
+    }
+
+    .favorites-section {
+        padding-bottom: 90px;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .favorites-intro {
+        padding-top: 45px;
+        padding-bottom: 35px;
+    }
+
+    .favorites-intro h1 {
+        font-size: 40px;
+        letter-spacing: -2px;
+    }
+
+    .favorites-section {
+        padding-bottom: 70px;
+    }
+
+    .favorites-items-heading {
+        padding-bottom: 16px;
+    }
+
+    .favorites-items-heading h2 {
+        font-size: 19px;
+    }
+
+    .favorites-empty {
+        padding: 40px 10px 70px;
+    }
+
+    .favorites-empty h2 {
+        font-size: 23px;
+    }
+
+    .favorites-empty p {
+        font-size: 13px;
+    }
+
+    .favorite-remove-button {
+        top: 8px;
+        right: 8px;
+        width: 34px;
+        height: 34px;
+    }
+
+}
+
+/* =================================
+   NORD — PRODUCT FAVORITES RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+
+    .product-favorite-action {
+        margin-bottom: 22px;
+    }
+
+    .product-favorite-button {
+        font-size: 13px;
+    }
+
+    .product-favorite-icon {
+        font-size: 22px;
+    }
+
+}

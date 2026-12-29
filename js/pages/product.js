@@ -3,6 +3,12 @@
 import { products } from "../data/products.js";
 import { addToCart } from "../modules/cart.js";
 
+import {
+    isFavorite,
+    addToFavorites,
+    removeFromFavorites
+} from "../modules/favorites.js";
+
 export function initProduct() {
 
     // Find product page elements
@@ -48,7 +54,64 @@ export function initProduct() {
 
     document.title = `${product.name} — NORD`;
 
+    // Product Favorites
 
+    const favoriteButton = document.querySelector("#toggle-favorite");
+    const favoriteIcon = document.querySelector("#favorite-button-icon");
+    const favoriteLabel = document.querySelector("#favorite-button-label");
+
+
+    if (favoriteButton && favoriteIcon && favoriteLabel) {
+
+        // Update favorite button appearance
+
+        function updateFavoriteButton() {
+
+            const active = isFavorite(product.id);
+
+            favoriteButton.setAttribute(
+                "aria-pressed",
+                String(active)
+            );
+
+            favoriteButton.setAttribute(
+                "aria-label",
+                active
+                    ? `Remove ${product.name} from favorites`
+                    : `Add ${product.name} to favorites`
+            );
+
+            favoriteIcon.textContent = active ? "♥" : "♡";
+
+            favoriteLabel.textContent = active
+                ? "Saved to favorites"
+                : "Save to favorites";
+
+        }
+
+
+        // Toggle favorite status
+
+        favoriteButton.addEventListener("click", () => {
+
+            const active = isFavorite(product.id);
+
+            const success = active
+                ? removeFromFavorites(product.id)
+                : addToFavorites(product.id);
+
+            if (success) {
+                updateFavoriteButton();
+            }
+
+        });
+
+
+        // Set initial button state
+
+        updateFavoriteButton();
+
+    }
     // Product image
 
     const image = document.querySelector("#product-image");

@@ -2,6 +2,12 @@
 
 import { products } from "../data/products.js";
 
+import {
+    isFavorite,
+    addToFavorites,
+    removeFromFavorites
+} from "../modules/favorites.js";
+
 
 export function initCatalog() {
 
@@ -77,36 +83,35 @@ export function initCatalog() {
 
     });
 
-// Sort products
+    // Sort products
 
-if (sortSelect) {
+    if (sortSelect) {
 
-    sortSelect.onchange = initCatalog;
+        sortSelect.onchange = initCatalog;
 
-    const sortMode = sortSelect.value;
+        const sortMode = sortSelect.value;
 
-    if (sortMode === "price-asc") {
+        if (sortMode === "price-asc") {
 
-        filteredProducts.sort((a, b) => a.price - b.price);
+            filteredProducts.sort((a, b) => a.price - b.price);
 
-    } else if (sortMode === "price-desc") {
+        } else if (sortMode === "price-desc") {
 
-        filteredProducts.sort((a, b) => b.price - a.price);
+            filteredProducts.sort((a, b) => b.price - a.price);
 
-    } else if (sortMode === "name-asc") {
+        } else if (sortMode === "name-asc") {
 
-        filteredProducts.sort((a, b) =>
-            a.name.localeCompare(b.name)
-        );
+            filteredProducts.sort((a, b) =>
+                a.name.localeCompare(b.name)
+            );
+
+        }
 
     }
-
-}
     // Display product count
 
     productCount.textContent =
-        `${filteredProducts.length} ${
-            filteredProducts.length === 1 ? "product" : "products"
+        `${filteredProducts.length} ${filteredProducts.length === 1 ? "product" : "products"
         }`;
 
 
@@ -262,14 +267,74 @@ if (sortSelect) {
 
         }
 
-
-        // Assemble card
+        // Assemble product card
 
         info.append(category, name, price);
 
         link.append(imageWrap, info);
 
-        card.append(link);
+
+        // Favorite button
+
+        const favoriteButton = document.createElement("button");
+
+        favoriteButton.type = "button";
+        favoriteButton.className = "catalog-favorite-button";
+
+
+        // Set initial favorite state
+
+        const initiallyFavorite = isFavorite(product.id);
+
+        favoriteButton.textContent = initiallyFavorite ? "♥" : "♡";
+
+        favoriteButton.setAttribute(
+            "aria-pressed",
+            String(initiallyFavorite)
+        );
+
+        favoriteButton.setAttribute(
+            "aria-label",
+            initiallyFavorite
+                ? `Remove ${product.name} from favorites`
+                : `Add ${product.name} to favorites`
+        );
+
+
+        // Toggle favorite status
+
+        favoriteButton.addEventListener("click", () => {
+
+            const active = isFavorite(product.id);
+
+            const success = active
+                ? removeFromFavorites(product.id)
+                : addToFavorites(product.id);
+
+            if (success) {
+
+                const updatedState = isFavorite(product.id);
+
+                favoriteButton.textContent = updatedState ? "♥" : "♡";
+
+                favoriteButton.setAttribute(
+                    "aria-pressed",
+                    String(updatedState)
+                );
+
+                favoriteButton.setAttribute(
+                    "aria-label",
+                    updatedState
+                        ? `Remove ${product.name} from favorites`
+                        : `Add ${product.name} to favorites`
+                );
+
+            }
+
+        });
+
+
+        card.append(link, favoriteButton);
 
         fragment.append(card);
 
