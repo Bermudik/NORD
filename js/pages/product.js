@@ -8,6 +8,14 @@ import {
     addToFavorites,
     removeFromFavorites
 } from "../modules/favorites.js";
+import {
+    getCompareItems,
+    isInCompare,
+    addToCompare,
+    removeFromCompare,
+    MAX_COMPARE_ITEMS
+} from "../modules/compare.js";
+import { updateCompareBadge } from "../modules/header.js";
 
 export function initProduct() {
 
@@ -103,13 +111,80 @@ export function initProduct() {
             if (success) {
                 updateFavoriteButton();
             }
-
         });
 
 
         // Set initial button state
 
         updateFavoriteButton();
+
+    }
+    // Product Compare
+
+    const compareButton = document.querySelector("#toggle-compare");
+    const compareButtonIcon = document.querySelector("#compare-button-icon");
+    const compareButtonLabel = document.querySelector("#compare-button-label");
+
+
+    if (compareButton && compareButtonIcon && compareButtonLabel) {
+
+        // Update compare button
+
+        function updateCompareButton() {
+
+            const active = isInCompare(product.id);
+            const compareItems = getCompareItems();
+
+            const isFull = compareItems.length >= MAX_COMPARE_ITEMS;
+
+            compareButton.disabled = !active && isFull;
+
+            compareButton.setAttribute(
+                "aria-pressed",
+                String(active)
+            );
+
+            compareButton.setAttribute(
+                "aria-label",
+                active
+                    ? `Remove ${product.name} from comparison`
+                    : "Add this product to comparison"
+            );
+
+            compareButtonIcon.textContent = active
+                ? "\u2713"
+                : "\u21c4";
+
+            compareButtonLabel.textContent = active
+                ? "Added to comparison"
+                : isFull
+                    ? "Comparison limit reached"
+                    : "Add to comparison";
+
+        }
+
+
+        // Toggle comparison status
+
+        compareButton.addEventListener("click", () => {
+
+            const active = isInCompare(product.id);
+
+            const success = active
+                ? removeFromCompare(product.id)
+                : addToCompare(product.id);
+
+            if (success) {
+                updateCompareButton();
+                updateCompareBadge();
+            }
+
+        });
+
+
+        // Set initial state
+
+        updateCompareButton();
 
     }
     // Product image

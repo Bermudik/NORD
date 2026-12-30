@@ -5,10 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="description"
-        content="Explore the NORD collection of contemporary clothing and accessories."
-    >
+    <meta name="description" content="Explore the NORD collection of contemporary clothing and accessories.">
 
     <title>Shop the Collection — NORD</title>
 
@@ -36,6 +33,9 @@
 
             <div class="header-actions">
                 <a href="favorites.html" aria-label="Favorites">♡</a>
+                <a href="compare.html" aria-label="Compare products">
+                    Compare (<span id="compare-badge">0</span>)
+                </a>
                 <a href="auth.html" aria-label="Account">Account</a>
                 <a href="cart.html" aria-label="Shopping bag">Bag (0)</a>
             </div>
@@ -74,36 +74,32 @@
 
             </div>
 
-     <!-- Catalog Toolbar -->
-<div class="catalog-toolbar">
+            <!-- Catalog Toolbar -->
+            <div class="catalog-toolbar">
 
-    <p id="product-count">
-        Our collection
-    </p>
+                <p id="product-count">
+                    Our collection
+                </p>
 
-    <label class="catalog-sort-label" for="sort-select">
+                <label class="catalog-sort-label" for="sort-select">
 
-        <span>Sort by</span>
+                    <span>Sort by</span>
 
-        <select id="sort-select">
-            <option value="recommended">Recommended</option>
-            <option value="price-asc">Price: Low to High</option>
-            <option value="price-desc">Price: High to Low</option>
-            <option value="name-asc">Name: A to Z</option>
-        </select>
+                    <select id="sort-select">
+                        <option value="recommended">Recommended</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="name-asc">Name: A to Z</option>
+                    </select>
 
-    </label>
+                </label>
 
-</div>
+            </div>
 
 
-<!-- Product Grid -->
-<div
-    class="product-grid"
-    id="product-grid"
-    aria-live="polite"
->
-</div>
+            <!-- Product Grid -->
+            <div class="product-grid" id="product-grid" aria-live="polite">
+            </div>
 
         </section>
 
@@ -131,4 +127,5 @@
     </footer>
 
 </body>
+
 </html>

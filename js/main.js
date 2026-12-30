@@ -7,6 +7,8 @@ import { updateCartBadge } from "./modules/cart.js";
 import { initCheckout } from "./pages/checkout.js";
 import { initOrderSuccess } from "./pages/order-success.js";
 import { initFavorites } from "./pages/favorites.js";
+import { initCompare } from "./pages/compare.js";
+import { updateCompareBadge } from "./modules/header.js";
 console.log("NORD project is running!");
 
 
@@ -25,6 +27,8 @@ initCatalog();
 initProduct();
 initCart();
 initFavorites();
+initCompare();
 initCheckout();
 initOrderSuccess();
 updateCartBadge();
+updateCompareBadge();

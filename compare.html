@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Compare your selected NORD clothing and accessories.">
+
+    <title>Compare Products &mdash; NORD</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="catalog.html?category=men">Men's</a>
+                <a href="catalog.html?category=women">Women's</a>
+                <a href="catalog.html?category=accessories">Accessories</a>
+                <a href="catalog.html?sale=true">Sale</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="favorites.html" aria-label="Favorites">♡</a>
+                <a href="compare.html" aria-label="Compare products">
+                    Compare (<span id="compare-badge">0</span>)
+                </a>
+                <a href="auth.html" aria-label="Account">
+                    Account
+                </a>
+
+                <a href="cart.html" aria-label="Shopping bag">
+                    Bag (0)
+                </a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+        <!-- Compare Introduction -->
+        <section class="catalog-intro container compare-intro">
+
+            <p class="eyebrow">PRODUCT SELECTION</p>
+
+            <h1>Compare pieces.</h1>
+
+            <p class="catalog-description">
+                Take a closer look at your selected pieces
+                and find the right fit for you.
+            </p>
+
+        </section>
+
+
+        <!-- Compare Content -->
+        <section class="compare-section container" id="compare-page">
+
+            <!-- Comparison Table -->
+            <div id="compare-content" hidden>
+
+                <div class="compare-items-heading">
+
+                    <h2>Product comparison</h2>
+
+                    <div class="compare-heading-actions">
+
+                        <p id="compare-count" aria-live="polite">
+                            0 of 3 products
+                        </p>
+
+                        <button class="compare-clear-button" id="clear-compare" type="button">
+                            Clear all
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="compare-table-wrapper">
+
+                    <table class="compare-table" id="compare-table" aria-label="Product comparison">
+
+                        <thead id="compare-table-head">
+                        </thead>
+
+                        <tbody id="compare-table-body">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+            <!-- Empty Comparison -->
+            <div class="compare-empty" id="compare-empty">
+
+                <h2>Your comparison starts here.</h2>
+
+                <p>
+                    Add up to three pieces from our collection
+                    to compare their details side by side.
+                </p>
+
+                <a href="catalog.html" class="cart-continue-link">
+                    Explore the collection
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <p>
+                Independent design concept.
+                Demonstration store &mdash; no real purchases or payments.
+            </p>
+
+            <span>
+                &copy; <span id="current-year">2026</span> NORD
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

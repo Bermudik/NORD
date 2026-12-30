@@ -7,6 +7,14 @@ import {
     addToFavorites,
     removeFromFavorites
 } from "../modules/favorites.js";
+import { updateCompareBadge } from "../modules/header.js";
+import {
+    getCompareItems,
+    isInCompare,
+    addToCompare,
+    removeFromCompare,
+    MAX_COMPARE_ITEMS
+} from "../modules/compare.js";
 
 
 export function initCatalog() {
@@ -150,6 +158,50 @@ export function initCatalog() {
     // Create product cards
 
     const fragment = document.createDocumentFragment();
+    // Update comparison buttons
+
+    function updateCompareButtons() {
+
+        const compareItems = getCompareItems();
+        const isFull = compareItems.length >= MAX_COMPARE_ITEMS;
+
+        const buttons = productGrid.querySelectorAll(
+            ".catalog-compare-button"
+        );
+
+        buttons.forEach(button => {
+
+            const productId = button.dataset.productId;
+            const productName = button.dataset.productName;
+
+            const active = compareItems.includes(productId);
+
+            button.textContent = active ? "\u2713" : "\u21c4";
+            button.disabled = !active && isFull;
+
+            button.setAttribute(
+                "aria-pressed",
+                String(active)
+            );
+
+            button.setAttribute(
+                "aria-label",
+                active
+                    ? `Remove ${productName} from comparison`
+                    : isFull
+                        ? "Comparison limit reached"
+                        : `Add ${productName} to comparison`
+            );
+
+            button.title = active
+                ? "Remove from comparison"
+                : isFull
+                    ? "Comparison limit reached"
+                    : "Add to comparison";
+
+        });
+
+    }
 
     filteredProducts.forEach(product => {
 
@@ -333,16 +385,41 @@ export function initCatalog() {
 
         });
 
+        // Compare button
 
-        card.append(link, favoriteButton);
+        const compareButton = document.createElement("button");
+
+        compareButton.type = "button";
+        compareButton.className = "catalog-compare-button";
+
+        compareButton.dataset.productId = product.id;
+        compareButton.dataset.productName = product.name;
+
+        compareButton.addEventListener("click", () => {
+
+            const active = isInCompare(product.id);
+
+            const success = active
+                ? removeFromCompare(product.id)
+                : addToCompare(product.id);
+
+            if (success) {
+                updateCompareButtons();
+                updateCompareBadge();
+            }
+        });
+
+
+        // Assemble product card
+
+        card.append(link, favoriteButton, compareButton);
 
         fragment.append(card);
-
     });
 
 
     // Render products
 
     productGrid.append(fragment);
-
+    updateCompareButtons();
 }

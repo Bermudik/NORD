@@ -33,6 +33,9 @@
 
             <div class="header-actions">
                 <a href="favorites.html" aria-label="Favorites">♡</a>
+                <a href="compare.html" aria-label="Compare products">
+                    Compare (<span id="compare-badge">0</span>)
+                </a>
                 <a href="auth.html" aria-label="Account">Account</a>
                 <a href="cart.html" aria-label="Shopping bag">Bag (0)</a>
             </div>
@@ -103,6 +106,23 @@
 
                             <span id="favorite-button-label">
                                 Save to favorites
+                            </span>
+
+                        </button>
+
+                    </div>
+                    <!-- Add to Compare -->
+                    <div class="product-compare-action">
+
+                        <button class="product-compare-button" id="toggle-compare" type="button"
+                            aria-label="Add this product to comparison" aria-pressed="false">
+
+                            <span class="product-compare-icon" id="compare-button-icon" aria-hidden="true">
+                                &#8644;
+                            </span>
+
+                            <span id="compare-button-label">
+                                Add to comparison
                             </span>
 
                         </button>
