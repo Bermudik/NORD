@@ -2320,3 +2320,312 @@ input {
     color: var(--color-muted);
     font-size: 14px;
 }
+
+/* =================================
+   NORD — AUTHENTICATION PAGE
+================================= */
+
+
+/* Auth Introduction */
+
+.auth-intro {
+    padding-top: 85px;
+    padding-bottom: 45px;
+    text-align: center;
+}
+
+.auth-intro h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 400;
+    letter-spacing: -2px;
+}
+
+.auth-description {
+    margin-top: 15px;
+    color: var(--color-muted);
+    font-size: 15px;
+}
+
+
+/* Auth Section */
+
+.auth-section {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 110px;
+}
+
+
+/* Auth Card */
+
+.auth-card {
+    width: 100%;
+    max-width: 560px;
+    padding: 48px;
+    background: var(--color-white);
+    border: 1px solid rgba(37, 39, 34, 0.1);
+}
+
+.auth-card-heading h2 {
+    margin-bottom: 12px;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.auth-card-heading>p:last-child {
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+
+/* Auth Form */
+
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 32px;
+}
+
+.auth-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.auth-field label {
+    font-size: 12px;
+}
+
+.auth-field input {
+    width: 100%;
+    min-height: 50px;
+    padding: 13px 15px;
+
+    border: 1px solid rgba(37, 39, 34, 0.2);
+
+    background: var(--color-white);
+    color: var(--color-charcoal);
+
+    font-family: inherit;
+    font-size: 14px;
+
+    border-radius: 0;
+    transition: border-color 0.2s ease;
+}
+
+.auth-field input:focus-visible {
+    outline: 2px solid var(--color-olive);
+    outline-offset: 3px;
+}
+
+
+/* Auth Submit Button */
+
+.auth-submit-button {
+    width: 100%;
+    min-height: 54px;
+    padding: 15px 20px;
+
+    border: none;
+
+    background: var(--color-charcoal);
+    color: var(--color-white);
+
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.auth-submit-button:hover {
+    background: var(--color-olive);
+}
+
+
+/* Auth Message */
+
+.auth-message {
+    padding: 13px 15px;
+
+    background: #EAE7DF;
+    color: var(--color-charcoal);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.auth-message[hidden] {
+    display: none;
+}
+
+
+/* Demo Notice */
+
+.auth-demo-note {
+    margin-top: 28px;
+    padding: 16px;
+
+    background: #EAE7DF;
+    color: var(--color-muted);
+
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+/* =================================
+   NORD — ACCOUNT PAGE
+================================= */
+
+
+/* Account Introduction */
+
+.account-intro {
+    padding-top: 85px;
+    padding-bottom: 45px;
+    text-align: center;
+}
+
+.account-intro h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 400;
+    letter-spacing: -2px;
+}
+
+.account-description {
+    margin-top: 15px;
+    color: var(--color-muted);
+    font-size: 15px;
+}
+
+
+/* Account Section */
+
+.account-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 110px;
+}
+
+
+/* Account Card */
+
+.account-card,
+.account-empty {
+    width: 100%;
+    max-width: 650px;
+    padding: 48px;
+
+    background: var(--color-white);
+
+    border: 1px solid rgba(37, 39, 34, 0.1);
+}
+
+.account-card h2,
+.account-empty h2 {
+    margin-bottom: 25px;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+
+/* Account Profile */
+
+.account-profile {
+    padding-block: 22px;
+    border-top: 1px solid rgba(37, 39, 34, 0.12);
+    border-bottom: 1px solid rgba(37, 39, 34, 0.12);
+}
+
+.account-profile-label {
+    color: var(--color-muted);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.account-profile-name {
+    margin-top: 9px;
+    font-size: 22px;
+}
+
+
+/* Account Demo Note */
+
+.account-demo-note {
+    margin-top: 22px;
+    padding: 16px;
+
+    background: #EAE7DF;
+    color: var(--color-muted);
+
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+
+/* Account Logout Button */
+
+.account-logout-button {
+    width: 100%;
+    min-height: 54px;
+    margin-top: 28px;
+    padding: 15px 20px;
+
+    border: none;
+
+    background: var(--color-charcoal);
+    color: var(--color-white);
+
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.account-logout-button:hover {
+    background: var(--color-olive);
+}
+
+.account-logout-button:focus-visible {
+    outline: 2px solid var(--color-olive);
+    outline-offset: 3px;
+}
+
+
+/* Empty Account */
+
+.account-empty>p:not(.eyebrow) {
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.account-empty .primary-button {
+    margin-top: 25px;
+}
+
+
+/* Account Message */
+
+.account-message {
+    width: 100%;
+    max-width: 650px;
+    margin-top: 20px;
+    padding: 14px 17px;
+
+    background: #EAE7DF;
+    color: var(--color-charcoal);
+
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.account-message[hidden] {
+    display: none;
+}

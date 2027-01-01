@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Create your NORD demonstration profile.">
+
+    <title>Account Access | NORD</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="catalog.html?category=men">Men's</a>
+                <a href="catalog.html?category=women">Women's</a>
+                <a href="catalog.html?category=accessories">Accessories</a>
+                <a href="catalog.html?sale=true">Sale</a>
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="favorites.html" aria-label="Favorites">&hearts;</a>
+
+                <a href="compare.html" aria-label="Compare products">
+                    Compare (<span id="compare-badge">0</span>)
+                </a>
+
+                <a href="account.html" aria-label="Account">Account</a>
+
+                <a href="cart.html" aria-label="Shopping bag">Bag (0)</a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main>
+
+        <!-- Auth Introduction -->
+        <section class="auth-intro container">
+
+            <p class="eyebrow">YOUR NORD PROFILE</p>
+
+            <h1>Welcome to NORD.</h1>
+
+            <p class="auth-description">
+                A personal space for your considered wardrobe.
+            </p>
+
+        </section>
+
+
+        <!-- Authentication -->
+        <section class="auth-section container" id="auth-page">
+
+            <div class="auth-card">
+
+                <div class="auth-card-heading">
+
+                    <p class="eyebrow">DEMONSTRATION ACCOUNT</p>
+
+                    <h2>Create your profile.</h2>
+
+                    <p>
+                        Choose a display name to create your
+                        demonstration profile.
+                    </p>
+
+                </div>
+
+
+                <!-- Profile Form -->
+                <form class="auth-form" id="auth-form">
+
+                    <div class="auth-field">
+
+                        <label for="profile-name">
+                            Display name
+                        </label>
+
+                        <input type="text" id="profile-name" name="displayName" minlength="2" maxlength="40"
+                            autocomplete="off" placeholder="Demo User" required>
+
+                    </div>
+
+
+                    <button type="submit" class="auth-submit-button" id="auth-submit-button">
+                        Create demo profile
+                    </button>
+
+                    <p class="auth-message" id="auth-form-message" role="status" aria-live="polite" hidden></p>
+
+                </form>
+
+
+                <div class="auth-demo-note">
+
+                    This is a demonstration profile only.
+                    No password, real account or server
+                    authentication is involved.
+
+                    Use a fictional display name.
+
+                    Your profile is stored locally in this browser.
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <a href="index.html" class="logo">NORD</a>
+
+            <p>
+                Independent design concept.
+                Demonstration store — no real purchases or payments.
+            </p>
+
+            <span>
+                &copy; <span id="current-year">2026</span> NORD
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

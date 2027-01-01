@@ -8,7 +8,12 @@ import { initCheckout } from "./pages/checkout.js";
 import { initOrderSuccess } from "./pages/order-success.js";
 import { initFavorites } from "./pages/favorites.js";
 import { initCompare } from "./pages/compare.js";
-import { updateCompareBadge } from "./modules/header.js";
+import {
+    updateCompareBadge,
+    updateAccountLink
+} from "./modules/header.js";
+import { initAuth } from "./pages/auth.js";
+import { initAccount } from "./pages/account.js";
 console.log("NORD project is running!");
 
 
@@ -30,5 +35,8 @@ initFavorites();
 initCompare();
 initCheckout();
 initOrderSuccess();
+initAuth();
+initAccount();
 updateCartBadge();
 updateCompareBadge();
+updateAccountLink();

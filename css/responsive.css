@@ -845,3 +845,94 @@
     }
 
 }
+
+/* =================================
+   NORD — AUTH RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .auth-intro {
+        padding-top: 65px;
+        padding-bottom: 35px;
+    }
+
+    .auth-intro h1 {
+        font-size: 40px;
+        letter-spacing: -1.5px;
+    }
+
+    .auth-section {
+        padding-bottom: 75px;
+    }
+
+    .auth-card {
+        padding: 32px 24px;
+    }
+
+    .auth-card-heading h2 {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .auth-intro h1 {
+        font-size: 34px;
+    }
+
+    .auth-card {
+        padding: 27px 19px;
+    }
+
+    .auth-form {
+        gap: 19px;
+    }
+
+}
+
+/* =================================
+   NORD — ACCOUNT RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .account-intro {
+        padding-top: 65px;
+        padding-bottom: 35px;
+    }
+
+    .account-intro h1 {
+        font-size: 40px;
+        letter-spacing: -1.5px;
+    }
+
+    .account-section {
+        padding-bottom: 75px;
+    }
+
+    .account-card,
+    .account-empty {
+        padding: 32px 24px;
+    }
+
+    .account-card h2,
+    .account-empty h2 {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .account-intro h1 {
+        font-size: 34px;
+    }
+
+    .account-card,
+    .account-empty {
+        padding: 27px 19px;
+    }
+
+}
