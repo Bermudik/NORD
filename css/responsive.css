@@ -936,3 +936,99 @@
     }
 
 }
+
+/* =========================================
+   NORD — ABOUT RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .about-hero.container {
+        min-height: 500px;
+        padding: 80px 55px;
+        margin-block: 36px 80px;
+    }
+
+    .about-story {
+        gap: 40px;
+    }
+
+    .about-principles-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 40px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    /* ABOUT HERO */
+
+    .about-hero.container {
+        min-height: auto;
+        padding: 72px 26px;
+        margin-block: 24px 70px;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(48px, 12vw, 70px);
+        letter-spacing: -2.5px;
+    }
+
+    .about-hero-description {
+        font-size: 14px;
+    }
+
+
+    /* BRAND STORY */
+
+    .about-story {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 70px;
+    }
+
+    .about-story-image {
+        aspect-ratio: 4 / 3;
+    }
+
+
+    /* BRAND PRINCIPLES */
+
+    .about-principles {
+        padding-block: 70px;
+    }
+
+    .about-principles-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-principles-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .about-principle h3 {
+        margin-top: 20px;
+    }
+
+
+    /* BRAND STATEMENT */
+
+    .about-statement {
+        padding-block: 78px;
+    }
+
+    .about-statement h2 {
+        font-size: clamp(36px, 9vw, 56px);
+    }
+
+
+    /* CALL TO ACTION */
+
+    .about-cta {
+        padding-block: 80px;
+    }
+
+}

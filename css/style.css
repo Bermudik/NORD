@@ -2629,3 +2629,222 @@ input {
 .account-message[hidden] {
     display: none;
 }
+
+/* =========================================
+   NORD — ABOUT PAGE
+========================================= */
+
+/* ABOUT HERO */
+
+.about-hero.container {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+
+    margin-block: 54px 112px;
+    padding: clamp(72px, 9vw, 124px) clamp(28px, 7vw, 100px);
+
+    background: var(--color-charcoal);
+    color: var(--color-cream);
+}
+
+.about-hero-content {
+    width: 100%;
+    max-width: 820px;
+}
+
+.about-hero .eyebrow {
+    color: #B5B99D;
+    margin-bottom: 28px;
+}
+
+.about-hero h1 {
+    font-size: clamp(54px, 8vw, 104px);
+    font-weight: 400;
+    line-height: 0.98;
+    letter-spacing: -5px;
+}
+
+.about-hero-description {
+    max-width: 510px;
+    margin-top: 30px;
+
+    color: rgba(245, 243, 237, 0.78);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.about-hero .primary-button {
+    background: var(--color-cream);
+    color: var(--color-charcoal);
+}
+
+.about-hero .primary-button:hover {
+    background: var(--color-olive);
+    color: var(--color-white);
+}
+
+
+/* BRAND STORY */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: clamp(42px, 8vw, 110px);
+
+    margin-bottom: 120px;
+}
+
+.about-story-visual {
+    overflow: hidden;
+    min-width: 0;
+}
+
+.about-story-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-story-content {
+    max-width: 510px;
+}
+
+.about-story-content .eyebrow {
+    margin-bottom: 18px;
+}
+
+.about-story-content h2 {
+    margin-bottom: 28px;
+
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
+
+.about-story-content>p:not(.eyebrow) {
+    margin-top: 17px;
+
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* BRAND PRINCIPLES */
+
+.about-principles {
+    padding-block: 100px;
+    background: #ECEAE2;
+}
+
+.about-principles-heading {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.about-principles-heading .eyebrow {
+    margin-bottom: 15px;
+}
+
+.about-principles-heading h2 {
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.about-principles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.about-principle {
+    padding-top: 25px;
+    border-top: 1px solid rgba(37, 39, 34, 0.25);
+}
+
+.about-principle-number {
+    color: var(--color-olive);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.about-principle h3 {
+    margin-top: 30px;
+
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: -0.5px;
+}
+
+.about-principle p {
+    max-width: 320px;
+    margin-top: 16px;
+
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* BRAND STATEMENT */
+
+.about-statement {
+    padding-block: 110px;
+
+    background: var(--color-charcoal);
+    color: var(--color-cream);
+}
+
+.about-statement-inner {
+    text-align: center;
+}
+
+.about-statement .eyebrow {
+    color: #B5B99D;
+    margin-bottom: 25px;
+}
+
+.about-statement h2 {
+    font-size: clamp(42px, 6vw, 76px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+.about-statement-inner>p:last-child {
+    margin-top: 28px;
+
+    color: rgba(245, 243, 237, 0.7);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ABOUT CALL TO ACTION */
+
+.about-cta {
+    padding-block: 110px;
+    text-align: center;
+}
+
+.about-cta .eyebrow {
+    margin-bottom: 18px;
+}
+
+.about-cta h2 {
+    max-width: 700px;
+    margin-inline: auto;
+
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+}
