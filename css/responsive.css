@@ -1032,3 +1032,79 @@
     }
 
 }
+
+/* =========================================
+   NORD — HELP RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .help-category {
+        grid-template-columns: 190px minmax(0, 1fr);
+        gap: 35px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    /* HELP HERO */
+
+    .help-hero {
+        padding-top: 75px;
+        padding-bottom: 65px;
+    }
+
+    .help-hero h1 {
+        font-size: clamp(42px, 10vw, 60px);
+        letter-spacing: -2px;
+    }
+
+    .help-hero-description {
+        font-size: 14px;
+    }
+
+
+    /* HELP CONTENT */
+
+    .help-content.container {
+        padding-bottom: 65px;
+    }
+
+    .help-category {
+        grid-template-columns: 1fr;
+        gap: 22px;
+
+        padding-block: 32px;
+    }
+
+    .help-category-heading h2 {
+        font-size: 21px;
+    }
+
+
+    /* FAQ ITEMS */
+
+    .help-item summary {
+        padding-block: 19px;
+        font-size: 13px;
+    }
+
+    .help-answer {
+        padding-right: 20px;
+        padding-bottom: 22px;
+    }
+
+
+    /* HELP CTA */
+
+    .help-cta {
+        padding-block: 75px;
+    }
+
+    .help-cta h2 {
+        font-size: clamp(36px, 9vw, 48px);
+    }
+
+}
